@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-canvas-light: #F6F7F4;
+  --color-surface-light: #FFFFFF;
+  --color-surface-muted-light: #ECF0EB;
+  --color-ink-light: #131B18;
+  --color-ink-muted-light: #4A5A53;
+  --color-border-light: #D5DDD7;
+
+  --color-canvas-dark: #0C1210;
+  --color-surface-dark: #131C19;
+  --color-surface-muted-dark: #1A2622;
+  --color-ink-dark: #EEF3F0;
+  --color-ink-muted-dark: #9BB0A7;
+  --color-border-dark: #25342E;
+
+  --color-forest: #1B5E4A;
+  --color-forest-bright: #34A882;
+  --color-forest-soft: #E3F0EB;
+  --color-ochre: #B67C2A;
+  --color-ochre-bright: #D4A14E;
+  --color-ochre-soft: #F7EFE1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas-light);
+    color: var(--color-ink-light);
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  html.dark {
+    background-color: var(--color-canvas-dark);
+    color: var(--color-ink-dark);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+.safe-pb {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.safe-pt {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

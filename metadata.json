@@ -1,0 +1,6 @@
+{
+  "name": "RUNYANKORE STUDIO",
+  "description": "Offline-first Runyankore-Rukiga language library, dictionary, translator, transcription studio, pronunciation laboratory, learning centre, and cultural archive by Talent Bruice Mystery Nkore.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

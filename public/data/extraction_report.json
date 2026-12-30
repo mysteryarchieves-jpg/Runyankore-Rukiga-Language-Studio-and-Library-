@@ -1,0 +1,147 @@
+{
+  "generatedAt": "2026-12-29T11:30:58.831Z",
+  "sources": [
+    {
+      "file": "Runyankore-Rukiga-Dictionary.pdf",
+      "pages": 213,
+      "chars": 849534,
+      "extractedEntries": 7516,
+      "duplicateHeadwordEntries": 70,
+      "note": "Complete A–Z extraction incl. misplaced book pp. 204–206."
+    },
+    {
+      "file": "runyankole_manual.pdf",
+      "pages": 123,
+      "chars": 111531,
+      "supplementaryEntriesAdded": 334,
+      "note": "Chapter 6 is MISSING in the source PDF (\"Chapter 6?????\" on p.96)."
+    },
+    {
+      "file": "ilide.info-letters-of-alphabet-pr_768ec4949553be41f820ccd7cf4dd13b.pdf",
+      "pages": 109,
+      "chars": 35143,
+      "note": "Slide 18 repeated for Ts & V; slide 21 omits R header; slides 22–23 clip S/Sh; slides 107–108 blank shells."
+    },
+    {
+      "file": "ilide.info-aaron-mushengyezi-oral-literature-for-children-rethinking-orality-literacy--pr_1385ef48366a07e617f86bb198d29446.pdf",
+      "pages": 353,
+      "chars": 628612,
+      "extractedCulturalItems": 365,
+      "note": "Appendix A–I extracted verbatim; Ch.2–3 inline excerpts excluded from counts to prevent double-counting. JK #16–17 and #24–25 numbering splits merged."
+    }
+  ],
+  "totals": {
+    "dictionaryEntries": 7850,
+    "unescoEntries": 7516,
+    "manualSupplementaryEntries": 334,
+    "dictionaryExamples": 495,
+    "phrasebankPairs": 566,
+    "culturalLibraryItems": 365
+  },
+  "dictionaryByDialect": {
+    "shared": 7462,
+    "runyankore": 360,
+    "rukiga": 28
+  },
+  "dictionaryByLetter": {
+    "A": 452,
+    "B": 84,
+    "C": 8,
+    "D": 13,
+    "E": 1889,
+    "O": 4440,
+    "F": 9,
+    "G": 25,
+    "H": 3,
+    "I": 19,
+    "J": 1,
+    "K": 319,
+    "L": 1,
+    "M": 173,
+    "N": 165,
+    "T": 23,
+    "P": 16,
+    "R": 117,
+    "S": 55,
+    "U": 4,
+    "W": 12,
+    "Y": 9,
+    "Z": 12,
+    "V": 1
+  },
+  "culturalLibraryCounts": {
+    "runyankore-rukiga": {
+      "riddles": 107,
+      "songs": 65,
+      "folktales": 11
+    },
+    "runyarwanda-rufumbira": {
+      "riddles": 84,
+      "songs": 20,
+      "folktales": 4
+    },
+    "luganda": {
+      "riddles": 33,
+      "songs": 37,
+      "folktales": 4
+    }
+  },
+  "anomalies": [
+    {
+      "type": "misplaced_block",
+      "source": "Runyankore-Rukiga-Dictionary.pdf",
+      "pdfPage": 206,
+      "bookPage": 204,
+      "note": "Book page 204 contains out-of-order entries (orwoya..omwizi / oraire gye..oruturuturu) before letter P."
+    },
+    {
+      "type": "misplaced_block",
+      "source": "Runyankore-Rukiga-Dictionary.pdf",
+      "pdfPage": 207,
+      "bookPage": 205,
+      "note": "Book page 205 contains out-of-order entries (orwoya..omwizi / oraire gye..oruturuturu) before letter P."
+    },
+    {
+      "type": "misplaced_block",
+      "source": "Runyankore-Rukiga-Dictionary.pdf",
+      "pdfPage": 208,
+      "bookPage": 206,
+      "note": "Book page 206 contains out-of-order entries (orwoya..omwizi / oraire gye..oruturuturu) before letter P."
+    },
+    {
+      "type": "missing_letters",
+      "source": "Runyankore-Rukiga-Dictionary.pdf",
+      "note": "Letters Q, V, and X have no sections; letter L has only one entry (lita, book p.74)."
+    },
+    {
+      "type": "source_typos_preserved",
+      "source": "Runyankore-Rukiga-Dictionary.pdf",
+      "note": "Preserved verbatim: duplicate okububuura1/2/3 example (p.122), duplicate okunyweisa1/2/3 example (p.129), duplicate okumwera1/2 (p.123), stray credit \"Ahimbisibwe Daisy\" under n'enki (p.80), \"ovakado\" (p.204), \"malkunutrition\" (p.206), \"wwter\" (p.175)."
+    },
+    {
+      "type": "missing_chapter",
+      "source": "runyankole_manual.pdf",
+      "note": "Chapter 6 is absent in the original PDF (\"Chapter 6?????\" appears on p.96)."
+    },
+    {
+      "type": "source_typos_preserved",
+      "source": "runyankole_manual.pdf",
+      "note": "Source typos noted: p.28 \"Nkunda\" for You love, p.31 \"Ekitookey\", p.52 \"makumi abiri\" for 50, p.85 \"Near future = -rya-\", p.116 \"Embwa | Dig\" (should be dog)."
+    },
+    {
+      "type": "numbering_splits",
+      "source": "oral-literature.pdf",
+      "note": "JK #16–17 and JK #24–25 in Appendix A merged; source header typo \"RUFUMBIRI\" corrected in UI label while preserved in notes."
+    },
+    {
+      "type": "linguistics_separation_audit",
+      "source": "all",
+      "note": "Zero Runyarwanda–Rufumbira or Luganda riddles, songs, or folktales were inserted into dictionary.json or phrasebank.json."
+    },
+    {
+      "type": "audio_readiness",
+      "source": "all",
+      "note": "All cultural items are marked audioStatus: \"text_only\" because source PDFs contain no embedded native audio recordings."
+    }
+  ]
+}
